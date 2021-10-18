@@ -1,0 +1,1 @@
+[Offizielle Spielanleitung](https://pegasusshop.de/media/pdf/3c/82/8d/4250231725357_de.pdf)
