@@ -4,7 +4,7 @@
 |----------------|-----------------|--------|
 | Analyst        | Alexandra Neb   | alexandra.neb@web.de |
 | Projektmanager | Philipp Glaser  | philipp.glaser@hof-univsersity.de |
-| Architekt      | Rouven Weil     |        |
+| Architekt      | Rouven Weil     | rouven.weil@gmail.com |
 | Entwickler     | Benjamin Gruber | benjamin.gruber94@gmail.com |
 
 # Cloud-Daten
