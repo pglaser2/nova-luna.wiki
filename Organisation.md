@@ -13,3 +13,4 @@
 |----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
 | Terminkalender | https://calendar.google.com/calendar/u/0?cid=MW41dmxuNGtucXBlYTF0anZhMjhhajh1YnNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ                                 |
 | Kalender-Abo   | https://calendar.google.com/calendar/ical/1n5vln4knqpea1tjva28aj8ubs%40group.calendar.google.com/private-25cd6ecaf518c3e3186884d18a66c89d/basic.ics |
+| Glossar | https://docs.google.com/spreadsheets/d/1S86RQnPU05O-ZSpI3PewKOgIUjxWvUuBJvAY-pKbp1k/edit?usp=sharing |
